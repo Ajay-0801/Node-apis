@@ -1,2 +1,10 @@
+# Dependencies
 node_modules/
+<<<<<<< HEAD
+=======
+
+# Environment variables
+>>>>>>> f3481d8c11d4ffc594ad1d801a40bc0c92c60202
 .env
+.env.*
+!.env.example
